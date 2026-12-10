@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/backend/AppDictionaries.Domain/AppDictionaries.Domain.csproj" />
+    <Project Path="src/backend/AppDictionaries.Application/AppDictionaries.Application.csproj" />
+    <Project Path="src/backend/AppDictionaries.Infrastructure/AppDictionaries.Infrastructure.csproj" />
+    <Project Path="src/backend/AppDictionaries.Api/AppDictionaries.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AppDictionaries.UnitTests/AppDictionaries.UnitTests.csproj" />
+    <Project Path="tests/AppDictionaries.IntegrationTests/AppDictionaries.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
